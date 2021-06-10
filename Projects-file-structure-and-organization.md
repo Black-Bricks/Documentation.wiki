@@ -1,0 +1,91 @@
+## Basic
+
+- Config
+    - Global constants
+    - Config files(optional)
+    - App starting point(optional)
+- Resources
+- Features
+    - Common
+        - DeviceList
+        - FirmwareUpdate
+    - Device
+        - Features(optional)
+            - Common
+            - Pager(if generic enough can be moved to Libraries)
+            - StatusPanel
+        - DeviceViewController
+    - DeviceScanner
+        - DeviceScannerViewController
+    - DeviceBrowser
+    - AppSettings
+    - DeviceSettings
+- Services
+    - BluetoothService
+    - StorageService
+- Libraries
+    - Network
+    - BLE
+    - Storage
+    - UI
+        - GeneralPopup
+        - PopupConstructor
+        - PrettyButton
+
+## With Redux
+
+- Config
+    - Global constants
+    - Config files(optional)
+    - App starting point(optional)
+- State
+    - AppState
+    - AppStateStore(Single source of truth)
+    - AppReducer
+- Resources
+- Features
+    - Common
+        - DeviceList
+        - FirmwareUpdate
+    - AppNavigation
+        - AppNavigationState
+        - AppNavigationActions
+        - AppNavigationReducer
+        - AppNavigation
+    - Device
+        - Features(optional)
+            - Common
+            - Pager(if generic enough can be moved to Libraries)
+            - StatusPanel
+        - DeviceState
+        - DeviceActions
+        - DeviceReducer
+        - DeviceViewController
+    - DeviceScanner
+        - DeviceScannerState
+        - DeviceScannerActions
+        - DeviceScannerReducer
+        - DeviceScannerViewController
+    - DeviceBrowser
+    - AppSettings
+    - DeviceSettings
+- Services
+    - BluetoothService
+        - BluetoothServiceState
+        - BluetoothServiceActions
+        - BluetoothServiceReducer
+        - BluetoothService
+    - StorageService
+        - StorageServiceState
+        - StorageServiceActions
+        - StorageServiceReducer
+        - StorageManager
+- Libraries
+    - StateStore
+    - Network
+    - BLE
+    - Storage
+    - UI
+        - GeneralPopup
+        - PopupConstructor
+        - PrettyButton
