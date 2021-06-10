@@ -1,2 +1,1 @@
-Welcome to the Documentation wiki
-BlackBricks
+Welcome to the Documentation wiki!
