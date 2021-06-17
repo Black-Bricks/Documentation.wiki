@@ -1,57 +1,16 @@
-## Basic
-
-- Config
-    - Global constants
-    - Config files(optional)
-    - App starting point(optional)
-- Resources
-- Features
-    - Common
-        - DeviceList
-        - FirmwareUpdate
-    - Device
-        - Features(optional)
-            - Common
-            - Pager(if generic enough can be moved to Libraries)
-            - StatusPanel
-        - DeviceViewController
-    - DeviceScanner
-        - DeviceScannerViewController
-    - DeviceBrowser
-    - AppSettings
-    - DeviceSettings
-- Services
-    - BluetoothService
-    - StorageService
-- Libraries
-    - Network
-    - BLE
-    - Storage
-    - UI
-        - GeneralPopup
-        - PopupConstructor
-        - PrettyButton
-
-## With Redux
-
-- Config
-    - Global constants
-    - Config files(optional)
-    - App starting point(optional)
-- State
-    - AppState
+- Main
+    - App starting point (init all middleware, AppStateStore)
     - AppStateStore(Single source of truth)
+    - AppState
     - AppReducer
+- Config
+    - Global constants
+    - Config files(optional)
 - Resources
 - Features
     - Common
         - DeviceList
         - FirmwareUpdate
-    - AppNavigation
-        - AppNavigationState
-        - AppNavigationActions
-        - AppNavigationReducer
-        - AppNavigation
     - Device
         - Features(optional)
             - Common
@@ -69,23 +28,30 @@
     - DeviceBrowser
     - AppSettings
     - DeviceSettings
-- Services
-    - BluetoothService
-        - BluetoothServiceState
-        - BluetoothServiceActions
-        - BluetoothServiceReducer
-        - BluetoothService
-    - StorageService
-        - StorageServiceState
-        - StorageServiceActions
-        - StorageServiceReducer
-        - StorageManager
+- Middleware
+    - AppNavigationMiddleware
+        - AppNavigationMiddlewareState
+        - AppNavigationMiddlewareActions
+        - AppNavigationMiddlewareReducer
+        - AppNavigationMiddleware
+    - BluetoothMiddleware
+        - BluetoothMiddlewareState
+        - BluetoothMiddlewareActions
+        - BluetoothMiddlewareReducer
+        - BluetoothMiddleware
+    - StorageMiddleware
+        - StorageMiddlewareState
+        - StorageMiddlewareActions
+        - StorageMiddlewareReducer
+        - StorageMiddleware
 - Libraries
     - StateStore
     - Network
     - BLE
     - Storage
     - UI
-        - GeneralPopup
-        - PopupConstructor
+        - KeyboardHelpers
+        - Dialogs
+            - GeneralPopup
+            - PopupConstructor
         - PrettyButton
