@@ -6,7 +6,7 @@
 - Features
 - Libraries
 
-## Full
+## Full with Redux
 
 - Main
     - App starting point (init all middleware, AppStateStore)
