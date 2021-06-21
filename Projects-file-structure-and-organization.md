@@ -1,3 +1,13 @@
+## Simple
+
+- Main
+- Config
+- Resources
+- Features
+- Libraries
+
+## Full
+
 - Main
     - App starting point (init all middleware, AppStateStore)
     - AppStateStore(Single source of truth)
